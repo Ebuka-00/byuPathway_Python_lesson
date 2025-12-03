@@ -1,0 +1,1 @@
+print("Welcome to CSE 110!")
